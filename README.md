@@ -8,6 +8,8 @@
 
 `1.0.6` 增加蓝牙手柄退出：按 `SELECT` 或 `HOME` 返回 Launcher。
 
+设备资料：[HoloCubic 平台介绍](https://clocteck.com/pages/holocubic) · [ClocTeck 官网](https://clocteck.com/)
+
 ## 目录结构
 
 ```text

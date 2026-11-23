@@ -1,3 +1,4 @@
+-- [HoloCubic platform](https://clocteck.com/pages/holocubic) | [ClocTeck website](https://clocteck.com/)
 local CURRENT_APP = app and app.current and app.current()
 assert(type(CURRENT_APP) == "table" and type(CURRENT_APP.entry) == "string", "current app entry is unavailable")
 
